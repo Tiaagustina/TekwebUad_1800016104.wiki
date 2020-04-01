@@ -1,3 +1,5 @@
+Berikut Langkah-Langkahnya : 
+
 1. Membuka localhost 4200 via cmd : cd tekwebtia ng server
 2. Kemudian Buka chrome/ mozila : localhost4200
 3. Lalu Buka folder kita coding menggunakan sublime / notepad++
@@ -7,8 +9,8 @@
 ![1](https://user-images.githubusercontent.com/62325222/78154723-cb07e580-7466-11ea-98aa-32a2c5d6a5e2.jpg)
  
 7. Buat dulu halaman pages home,student, and teacher di git bash - ng generate component pages/home - ng generate component pages/teacher - ng generate component pages/student
-8. Hasil nya file ter install otomatis 
-9. Buka file app.routing.moudule.ts tambah seperti ini 
+8. Hasil filenya akan ter install secara otomatis 
+9. Kemudian buka file app.routing.moudule.ts tambah seperti ini 
 ![2](https://user-images.githubusercontent.com/62325222/78154806-e4109680-7466-11ea-8d35-c455b5250659.jpg)
 10. Buka file app.module.ts tambah seperti ini 
 ![31](https://user-images.githubusercontent.com/62325222/78154849-f12d8580-7466-11ea-9d72-b2e964fe2b17.jpg)
