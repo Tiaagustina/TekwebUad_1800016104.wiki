@@ -1,4 +1,4 @@
-Berikut Langkah-Langkahnya : 
+**Berikut Langkah-Langkahnya** : 
 
 1. Membuka localhost 4200 via cmd : cd tekwebtia ng server
 2. Kemudian Buka chrome/ mozila : localhost4200
