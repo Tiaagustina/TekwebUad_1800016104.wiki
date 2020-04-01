@@ -4,7 +4,7 @@
 2. Kemudian Buka chrome/ mozila : localhost4200
 3. Lalu Buka folder kita coding menggunakan sublime / notepad++
 4. Saya menggunakan sublime text
-5. Buka folder nya tekwetia
+5. Buka folder nya tekwebtia
 6. Open folder di sublime file app/halaman utama.html 
 ![1](https://user-images.githubusercontent.com/62325222/78154723-cb07e580-7466-11ea-98aa-32a2c5d6a5e2.jpg)
  
