@@ -14,7 +14,8 @@
 ![31](https://user-images.githubusercontent.com/62325222/78154849-f12d8580-7466-11ea-9d72-b2e964fe2b17.jpg)
 
 11. Buka file app.component.ts template ganti sesuaikan nama html yang dibuat 
-12. hasilnya akan seperti ini
+12. Kemudian buat Style css untuk design pada html home,html student,dan html teacher.
+13. hasilnya akan seperti ini
 ![20200401_225221](https://user-images.githubusercontent.com/62325222/78196308-29a38280-74ac-11ea-894a-aaeee1e924b3.jpg)
 
 
