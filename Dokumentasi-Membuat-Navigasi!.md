@@ -17,5 +17,7 @@
 13. hasilnya pada halaman pages/home 
 19. pada halaman navigasi 
 
+![20200401_225221](https://user-images.githubusercontent.com/62325222/78196308-29a38280-74ac-11ea-894a-aaeee1e924b3.jpg)
+
 
 
