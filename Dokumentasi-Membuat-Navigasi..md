@@ -10,7 +10,6 @@
  
 7. Buat dulu halaman pages home,student, and teacher di git bash - ng generate component pages/home - ng generate component pages/teacher - ng generate component pages/student
 8. Hasil filenya akan ter install secara otomatis 
-![20200402_065851](https://user-images.githubusercontent.com/62325222/78197433-894f5d00-74af-11ea-8fc1-1c400705788b.jpg)
 
 9. Kemudian buka file app.routing.moudule.ts tambah seperti ini 
 ![2](https://user-images.githubusercontent.com/62325222/78154806-e4109680-7466-11ea-8d35-c455b5250659.jpg)
